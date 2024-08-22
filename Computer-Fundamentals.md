@@ -1,6 +1,6 @@
-### Types of Computers 
+### Types of Devices
 
-There are 8 types computers that are often used: 
+There are eight (8) types devices that are often used: 
 
 **DESKTOP COMPUTERS** - comes with either components built into the screen (ALL-IN-ONE), or a monitor + separate HDD that serves as one computer unit 
 
