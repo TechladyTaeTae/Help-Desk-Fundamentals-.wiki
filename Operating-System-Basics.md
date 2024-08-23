@@ -54,63 +54,63 @@ Your OS comes with utilities that allows the user to configure and monitor the c
 
 ### Types of Operating Systems (OS) 
 
-_To find out which which Windows OS you are using on Win7/8/10, navigate to CONTROL PANEL>SYSTEM AND SECURITY > SYSTEM
+To find out which which Windows OS you are using on Win7/8/10, navigate to CONTROL PANEL>SYSTEM AND SECURITY > SYSTEM
 * **Windows Home Edition**  
 * Most offices tend to use **Windows Enterprise** 
 * **Network OS (NOS)** or ****Server OS**** (Like **Windows Server**)
+* Sometimes called NETWORK OS or NOS
+* Same code base as workstation 
+* More powerful, secure, and reliable 
+* You may have a little more CLI than GUI working on this OS
+* Includes network applications and client licensing 
+* Windows Server, Linux or Unix has server OS
 * Mobile devices have their own OS, such as Android (derived from Linux) and iOS (Apple)###  
 * **UNIX** is a popular multi-user, multi-tasking OS, developed by Bell Labs in the 70s. 
 * > UNIX is a command line-based system with additional applications that displays a graphic oriented OS that is similar to Windows. 
 * > Contains proprietary/copyright/patented code
 * > Mac and Linux are UNIX based, but not Windows
-Linux
-Derived from UNIX but fully open source
-Multiple distributions (distros)
-SUSE, Red Hat, Fedora, Debian, Ubuntu, Mint
-Linux has the largest share of Server computers
-Millions of people use Linux. Linux is used for: 
-Android phones and tablets
-Servers
-TVs, Cameras, DVD players, etc.
-Amazon’s company computers use Linux
-Computers that helps run Google + Google search results are Linux-based
-Planes
-US Postal Service computers and servers are managed through Linux
-Even the New York Stock Exchange uses Linux to help run its exchange
-CHROME OS
-Derived from Linux to run Chromebook and Chromebox hardware
-Designed to work with web applications rather than locally-installed software
+* **Linux** - Derived from UNIX but fully open source
+> * Multiple distributions (distros)
+> * SUSE, Red Hat, Fedora, Debian, Ubuntu, Mint
+> * Linux has the largest share of Server computers
+> * Millions of people use Linux. Linux is used for: 
+> * Android phones and tablets
+> * Servers
+> * TVs, Cameras, DVD players, etc.
+> * Amazon’s company computers use Linux
+> * Computers that helps run Google + Google search results are Linux-based
+> * Planes
+> * US Postal Service computers and servers are managed through Linux
+> * Even the New York Stock Exchange uses Linux to help run its exchange
+* **Chrome OS**
+* Derived from Linux to run Chromebook and Chromebox hardware
+* Designed to work with web applications rather than locally-installed software
 
-SERVER OS
-☐ Sometimes called NETWORK OS or NOS
-Same code base as workstation 
-More powerful, secure, and reliable 
-You may have a little more CLI than GUI working on this OS
-Includes network applications and client licensing 
-Windows Server, Linux or Unix has server OS
-COMMERCIAL vs OPEN SOURCE OS
-Commercial OS
-User must purchase license
-Secret proprietary code issued by vendor
-Includes Microsoft, Apple iOS [mobile], Mac OSX
-Open Source OS
-Programming code is published freely, and can be reused or modified (with some conditions) 
-May still be used in the same manner as commercial OS
-Includes UNIX, Linux, and Android
-EMBEDDED OS
-Designed for one specific function.
-Reliability is highly important. It is essential for the device to function properly
-Static environment 
-Time-sensitive operation
-Real Time Operating Systems (RTOS)
-Embedded OS acts as firmware in an embedded system
-Examples:
-ATMS
-Traffic lights
-POS terminals
-Digital cameras
-GPS
-Elevators
-Flow valves
-Drip meters
+### Commercial OS vs Open-Source OS vs Embedded OS
+**Commercial OS**
+* User must purchase a license
+* A secret proprietary code issued by vendor and sent to the user or the user responsible for distributing an activation code. 
+* Includes Microsoft, Apple iOS [mobile], Mac OSX
+
+**Open Source OS**
+* Programming code is published freely, and can be reused or modified (with some conditions) 
+* May still be used in the same manner as commercial OS
+* Includes UNIX, Linux, and Android
+
+**Embedded OS**
+* Designed for one specific function.
+* Reliability is highly important. It is essential for the device to function properly
+* Static environment 
+* Time-sensitive operation
+* Real Time Operating Systems (RTOS)
+* Embedded OS acts as firmware in an embedded system
+Examples of an embedded OS includes:
+> * ATMS
+> * Traffic lights
+> * POS terminals
+> * Digital cameras
+> * GPS
+> * Elevators
+> * Flow valves
+> * Drip meters
 
