@@ -21,23 +21,23 @@ Examples of the interface between the computer and the user are:
 
 Examples of the interface between the applications and hardware include: 
 * **Device Driver** – this is software that allows communication, control, and configuration of hardware. 
-* > In laments terms, device drivers tells your computer how to use the hardware and allows the hardware to communicate with the computer. 
-* > An example of a device driver would be the CD that comes with the printer that you need to hook up to your computer. The data on the CD will tell your computer how to use the printer, and will allow the printer to communicate with the computer. 
-* >>  Let’s say the printer that you connected to your computer is not printing. The only thing that printer will do is power on, and that’s it. Nothing more. 
-* > > > If the printer is connected properly, with device drivers installed, then take a look at the device driver to ensure the computer is talking (or communicating) with the printer properly. In order to take a look at the device driver, you would have to open the device manager. 
-* > > > > To access the device manager, you can search DEVICE MANAGER in the START search window. 
-* > > > > > OR click START> CONTROL MANAGER > DEVICE MANAGER
+> * In laments terms, device drivers tells your computer how to use the hardware and allows the hardware to communicate with the computer. 
+> * An example of a device driver would be the CD that comes with the printer that you need to hook up to your computer. The data on the CD will tell your computer how to use the printer, and will allow the printer to communicate with the computer. 
+> > * Let’s say the printer that you connected to your computer is not printing. The only thing that printer will do is power on, and that’s it. Nothing more. 
+> > * If the printer is connected properly, with device drivers installed, then take a look at the device driver to ensure the computer is talking (or communicating) with the printer properly. In order to take a look at the device driver, you would have to open the device manager. 
+> > > * To access the device manager, you can search DEVICE MANAGER in the START search window. 
+> > > *OR click START> CONTROL MANAGER > DEVICE MANAGER
 
 * **Firmware** - this is permanent software that is programmed into the computer’s memory.
-* > Firmware is software that is very closely tied to the function of hardware
-* > Both PCs and Laptops have firmware
-* > BIOS (Basic input/Output System) is an example of firmware.
-* > Unified Extensible Firmware Interface (UEFI) is also an example of firmware.
-* Many other components have embedded firmware, such as: 
-> * Graphics adapters
-> * Disk drives
-> * Network adapters
-> * Printers 
+> * Firmware is software that is very closely tied to the function of hardware
+> * Both PCs and Laptops have firmware
+> * BIOS (Basic input/Output System) is an example of firmware.
+> * Unified Extensible Firmware Interface (UEFI) is also an example of firmware.
+> * Many other components have embedded firmware, such as: 
+> > * Graphics adapters
+> > * Disk drives
+> > * Network adapters
+> > * Printers 
 
 ### Monitoring System Health 
 
@@ -58,17 +58,17 @@ To find out which which Windows OS you are using on Win7/8/10, navigate to CONTR
 * **Windows Home Edition**  
 * Most offices tend to use **Windows Enterprise** 
 * **Network OS (NOS)** or ****Server OS**** (Like **Windows Server**)
-* Sometimes called NETWORK OS or NOS
-* Same code base as workstation 
-* More powerful, secure, and reliable 
-* You may have a little more CLI than GUI working on this OS
-* Includes network applications and client licensing 
-* Windows Server, Linux or Unix has server OS
-* Mobile devices have their own OS, such as Android (derived from Linux) and iOS (Apple)###  
+> * Sometimes called NETWORK OS or NOS
+> * Same code base as workstation 
+> * More powerful, secure, and reliable 
+> * You may have a little more CLI than GUI working on this OS
+> * Includes network applications and client licensing 
+> * Windows Server, Linux or Unix has server OS
+> * Mobile devices have their own OS, such as Android (derived from Linux) and iOS (Apple)###  
 * **UNIX** is a popular multi-user, multi-tasking OS, developed by Bell Labs in the 70s. 
-* > UNIX is a command line-based system with additional applications that displays a graphic oriented OS that is similar to Windows. 
-* > Contains proprietary/copyright/patented code
-* > Mac and Linux are UNIX based, but not Windows
+> * UNIX is a command line-based system with additional applications that displays a graphic oriented OS that is similar to Windows. 
+> * Contains proprietary/copyright/patented code
+> * Mac and Linux are UNIX based, but not Windows
 * **Linux** - Derived from UNIX but fully open source
 > * Multiple distributions (distros)
 > * SUSE, Red Hat, Fedora, Debian, Ubuntu, Mint
