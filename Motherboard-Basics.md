@@ -1,5 +1,3 @@
-### Motherboard Parts
-
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Computer-motherboard.jpg/640px-Computer-motherboard.jpg)
 
 **Q:** What is a motherboard? 
@@ -8,6 +6,8 @@
 
 ![](https://media.licdn.com/dms/image/D4D12AQEfwxyppQjp9A/article-cover_image-shrink_600_2000/0/1662417949876?e=2147483647&v=beta&t=QzhStGLbh46x33vVhw0_AvPwUJnEJ2ssk8dFAOUaa_E)
 
+
+### Motherboard Parts
 **CPU** – Central Processing Unit 
 * Handles the bulk of the computing function. It’s your computer’s “brains.” 
 * One well-known brand of CPUs includes the Intel Pentium Processor.
@@ -64,10 +64,21 @@
 * The ports are connected to the storage devices through a SATA cable. SATA connects internal drives, while eSATA connected external drives. 
 
 **Integrated Drive Electronics Connectors** 
-Just like SATA, it connects storage devices, like HDD and optical drives, to the motherboard. 
-PATA and SATA are both variants of IDE interfaces, with IDE referencing a parallel connection. 
-IDE is the older technology, and SATA has higher data transfer speeds. 
-You can check whether you have an IDE or SATA connection in BIOS if you can't find your motherboard setup in Google, or in the boxes laying around your
-#7 – ATX POWER CONNECTOR [THE BIG POWER CONNECTOR] – one of the largest connectors inside a computer, connects a power supply to an ATX style mobo. It only fits in the mobo one way. Please note that a 24-pin connector can be used on a mobo with a 20-pin connector by leaving the four additional pins disconnected. But if you have a 24-pin connection on your mobo, all 24-pins need to be connected. 
-#8 – FAN CONNECTOR – a fan inside, or attached, to a computer that is used for active cooling. Controlled with 3 or 4 pin connectors 
-#9 – FRONT PANEL CONNECTOR – Controls computer power, reset button, and internal speakers. 
+* Just like SATA, it connects storage devices, like HDD and optical drives, to the motherboard. 
+* PATA and SATA are both variants of IDE interfaces, with IDE referencing a parallel connection. 
+* IDE is the older technology, and SATA has higher data transfer speeds. 
+* You can check whether you have an IDE or SATA connection in BIOS if you can't find your motherboard setup in Google, or in the boxes laying around your office. 
+
+**ATX Power Connector**
+* One of the largest connectors inside a computer, connects a power supply to an ATX style mobo. 
+* It only fits in the mobo one way. Please note that a 24-pin connector can be used on a mobo with a 20-pin connector by leaving the four additional pins disconnected. But if you have a 24-pin connection on your mobo, all 24-pins need to be connected. 
+
+**Fan Connector**
+* A fan inside or attached to a computer that is used for active cooling. 
+* Controlled with 3 or 4 pin connectors 
+
+**Front Panel Connector**
+* Controls computer power, reset button, and internal speakers. 
+
+### Motherboard Ports
+
